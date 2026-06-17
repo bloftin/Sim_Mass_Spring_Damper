@@ -1,4 +1,15 @@
 /*************************************************************************
+Copyright (C) 2026 Ben Loftin
+
+Author: Ben Loftin
+
+This file is licensed under the GNU General Public License version 3.
+You may redistribute and/or modify it under the terms of the GPLv3.
+
+SPDX-License-Identifier: GPL-3.0-only
+**************************************************************************/
+
+/*************************************************************************
 PURPOSE: (Mass Spring Damper Object Structure)
 LIBRARY DEPENDENCIES:
     (

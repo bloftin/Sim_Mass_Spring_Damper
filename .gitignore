@@ -29,6 +29,14 @@ trick.zip
 **/.trick/
 
 # Trick build outputs
+build/
+S_main_*.exe
+S_source.*
+io_*
+trick_*
+MAKE_err
+MAKE_out
+
 SIM_Mass_Spring_Damper/build/
 SIM_Mass_Spring_Damper/S_main_*.exe
 SIM_Mass_Spring_Damper/S_source.*
@@ -38,10 +46,22 @@ SIM_Mass_Spring_Damper/MAKE_err
 SIM_Mass_Spring_Damper/MAKE_out
 
 # Runtime outputs
+log_*.csv
+RUN_*/log_*.csv
+RUN_*/log_*.header
+RUN_*/*.png
+RUN_*/plots*/
+RUN_*/plots_*/
+RUN_*/run_debug.txt
+
 SIM_Mass_Spring_Damper/log_*.csv
 SIM_Mass_Spring_Damper/RUN_*/plots*/
 SIM_Mass_Spring_Damper/RUN_*/plots_*/
 SIM_Mass_Spring_Damper/RUN_*/run_debug.txt
+
+# Generated validation outputs
+validation/free_decay/free_decay_compare.png
+validation/free_decay/validation_results.csv
 
 # Python cache
 __pycache__/

@@ -2,6 +2,14 @@
 
 ![Mass spring damper system](images/mass_spring_damper_system.png)
 
+## Dependencies
+
+This simulation requires to be run with NASA's Trick simulation environment, https://github.com/nasa/trick
+
+Default installation of the SIM_Mass_Spring_Damper is to check it out to the trick/trick_sims folder
+
+git clone git@github.com:bloftin/Sim_Mass_Spring_Damper.git
+
 ## Description
 
 This simulation models a one-dimensional mass-spring-damper oscillator. It is intended as a compact Trick example for second-order dynamics, state-space form, numerical integration, data recording, plotting, and analytic free-decay validation.
