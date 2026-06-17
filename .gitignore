@@ -1,0 +1,54 @@
+# Trick generated build/runtime artifacts
+DP_Product/
+**/DP_Product/
+
+RUN_*/S_job_execution
+RUN_*/S_run_summary
+RUN_*/*_init_log.csv
+RUN_*/send_hs
+RUN_*/varserver_log
+
+**/S_job_execution
+**/S_run_summary
+**/_init_log.csv
+**/send_hs
+**/varserver_log
+
+S_sie.resource
+**/S_sie.resource
+
+makefile
+**/makefile
+
+trick.zip
+**/trick.zip
+
+
+# Trick local metadata/state
+.trick/
+**/.trick/
+
+# Trick build outputs
+SIM_Mass_Spring_Damper/build/
+SIM_Mass_Spring_Damper/S_main_*.exe
+SIM_Mass_Spring_Damper/S_source.*
+SIM_Mass_Spring_Damper/io_*
+SIM_Mass_Spring_Damper/trick_*
+SIM_Mass_Spring_Damper/MAKE_err
+SIM_Mass_Spring_Damper/MAKE_out
+
+# Runtime outputs
+SIM_Mass_Spring_Damper/log_*.csv
+SIM_Mass_Spring_Damper/RUN_*/plots*/
+SIM_Mass_Spring_Damper/RUN_*/plots_*/
+SIM_Mass_Spring_Damper/RUN_*/run_debug.txt
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor/system
+.vscode/
+.DS_Store
+Thumbs.db

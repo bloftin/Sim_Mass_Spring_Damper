@@ -1,0 +1,11 @@
+quantity,value,units,description
+mass,1.0,kg,Default configured mass.
+damping,1.0,N*s/m,Default configured viscous damping coefficient.
+stiffness,25.0,N/m,Default configured spring stiffness.
+x0,0.10,m,Default analytic initial position.
+v0,0.0,m/s,Default analytic initial velocity.
+omega_n,5.0,rad/s,sqrt(k / m).
+alpha,0.5,1/s,Exponential decay rate c / (2 m).
+zeta,0.1,--,c / (2 sqrt(k m)).
+omega_d,4.9749371855331,rad/s,omega_n sqrt(1 - zeta^2).
+damping_case,underdamped,--,Default analytic solution branch.
